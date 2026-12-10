@@ -20,8 +20,7 @@
   .week{width:clamp(13px, 2vw, 22px);height:clamp(13px, 2vw, 22px);border-radius:7px;border:2px solid #AEA434;background:#fff;cursor:pointer;flex:0 0 auto}
   .week:hover{outline:3px solid #AEA434;outline-offset:1px}
   .week.current{background:#FFD93D;border-color:#E8A87C}
-  .birthday{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 8px;font-size:clamp(9px, 1.4vw, 12px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
-  .photo,.event{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 8px;font-size:clamp(9px, 1.4vw, 12px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
+  .birthday,.photo,.event{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 8px;font-size:clamp(9px, 1.4vw, 12px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
   #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;max-width:320px;pointer-events:auto;box-shadow:0 8px 24px rgba(0,0,0,.25)}
   #tip a{color:#FFFFFF;text-decoration:underline;cursor:pointer}
   #tip b{font-size:13px}
@@ -119,8 +118,8 @@ function buildGrid(events){
     if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
     else if (isFuture) { el.style.background = future.fill + '33'; el.style.borderColor = future.border; }
     else { el.style.background = dec.fill + '66'; el.style.borderColor = dec.border; }
-    if (isBirthday) el.textContent = age === 0 && ev ? ev.icon + ' ' + ev.title : '🎂 ' + age + ' in ' + year;
-    if (ev && !isBirthday) el.textContent = ev.icon + ' ' + (ev.label || ev.title);
+    if (ev) el.textContent = ev.icon + ' ' + ev.title;
+    else if (isBirthday) el.textContent = '🎂 ' + age + ' in ' + year;
     if (isBirthday && whiteTextOn.includes(dec.fill)) el.style.color = '#FFFFFF';
     const lines = ['Week ' + n + ' / ' + fmt(date)];
     if (ev && ev.location) lines.push('📍 ' + ev.location);

@@ -130,7 +130,7 @@ function buildGrid(events){
     if (isBirthday && !ev) lines.push('🎂 ' + age + ' in ' + year);
     el.addEventListener('mouseenter', () => {
       clearTimeout(hideTimer);
-      tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (ev && ev.link ? '<br><a href="' + ev.link + '" target="_blank" rel="noopener">Open the full letter image</a>' : '') + (ev && ev.image ? '<br><img src="' + ev.image + '" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
+      tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (ev && ev.image ? '<br><img src="' + ev.image + '" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
       tip.dataset.event = ev ? ev.date : '';
       showTip();
     });
@@ -139,7 +139,7 @@ function buildGrid(events){
       tip.style.top = (e.clientY + 14) + 'px';
     });
     el.addEventListener('mouseleave', () => { if (isMobile()) return; hideTimer = setTimeout(hideTip, 400); });
-    el.addEventListener('click', () => { if (isMobile()) { showTip(); backdrop.classList.add('show'); } else if (ev && ev.link) { window.open(ev.link, '_blank'); hideTip(); } });
+    el.addEventListener('click', () => { if (isMobile()) { showTip(); backdrop.classList.add('show'); } });
     grid.appendChild(el);
     n++;
   }

@@ -18,7 +18,6 @@
               in the description below
     location: shown under the Week heading in the tooltip (optional)
     image:    path to a photo shown in the tooltip (optional)
-    link:     clicking the box opens this in a new tab (optional)
   Then a blank line, then the description - as many lines as you like.
   The description is shown in the tooltip, under the title.
 -->
@@ -36,7 +35,6 @@ title: Mom's letter
 image: images/mom-letter.jpg
 
 Mom wrote about my birth in a letter to her nieces (my cousins) in Vancouver.
-👉 Click this box to open the full letter image
 ---
 date: 1994-05-04
 icon: 📷

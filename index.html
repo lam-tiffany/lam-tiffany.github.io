@@ -22,7 +22,8 @@
   .week.current{background:#FFD93D;border-color:#E8A87C}
   .birthday{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 8px;font-size:clamp(9px, 1.4vw, 12px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
   .photo{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 6px;font-size:clamp(9px, 1.4vw, 12px);display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap}
-  #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;max-width:320px;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;max-width:320px;pointer-events:auto;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  #tip a{color:#FFFFFF;text-decoration:underline;cursor:pointer}
   #tip b{font-size:13px}
   @media(max-width:640px){h1{font-size:clamp(24px, 7vw, 36px)}header{padding:20px 16px 14px}main{padding:12px 16px 32px}}
 </style>
@@ -45,6 +46,7 @@ const today = new Date();
 const end = new Date(2034, 11, 31);
 const grid = document.getElementById('grid');
 const tip = document.getElementById('tip');
+let hideTimer;
 
 // Palette, one colour per decade
 const decade = [
@@ -68,25 +70,29 @@ for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 7)) {
   const bday = new Date(year, 3, 20);
   const isBirthday = date <= bday && bday < new Date(date.getTime() + 7 * 86400000);
   const isBorn = fmt(date) === '1994-04-20';
+  const isLetter = fmt(date) === '1994-04-27';
   const isPhoto = fmt(date) === '1994-05-04';
   const isFuture = date > today;
   const isCurrent = date <= today && new Date(date.getTime() + 7 * 86400000) > today;
   const el = document.createElement('div');
-  el.className = 'week' + (isBirthday ? ' birthday' : '') + (isCurrent ? ' current' : '') + (isPhoto ? ' photo' : '');
+  el.className = 'week' + (isBirthday ? ' birthday' : '') + (isCurrent ? ' current' : '') + ((isPhoto || isLetter) ? ' photo' : '');
   const dec = decade[Math.min(Math.floor(age / 10), decade.length - 1)];
   if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
   else if (isFuture) { el.style.background = future.fill + '66'; el.style.borderColor = future.border; }
   else { el.style.background = dec.fill + '66'; el.style.borderColor = dec.border; }
   if (isBirthday) el.textContent = age === 0 ? '✨ I entered the world' : '🎂 ' + age + ' in ' + year;
   if (isPhoto) el.textContent = '📷';
+  if (isLetter) el.textContent = '📷';
   if (isBirthday && whiteTextOn.includes(dec.fill)) el.style.color = '#FFFFFF';
   const lines = ['Week ' + n + ' / ' + fmt(date)];
   if (isBorn) lines.push('📍 Hong Kong - Canossa Hospital');
-  if (isPhoto) lines.push('📍 Sai Wan (first home!), Hong Kong');
+  if (isPhoto) lines.push('📍 Hong Kong - Sai Wan home (first home!)');
+  if (isLetter) lines.push('📷 Mom wrote about my birth in a letter to her nieces (my cousins) in Vancouver. 👉 Click this box to open the full letter image');
   if (isBirthday) lines.push(age === 0 ? '✨ I entered the world' : '🎂 ' + age + ' in ' + year);
   if (isBorn) lines.push('Happily began life at Canossa Hospital in Hong Kong - a place my mom, an ex-Catholic who went to Canossa school, felt close to. Dad bought Mom a stained-glass lamp - a “Tiffany Lamp” - as a push gift, a pun on my name. And my uncle, an oral and maxillofacial surgeon at the hospital, kept popping over to check on us.');
-  if (isPhoto) lines.push('📷 My earliest picture - with Granddad and my elder sister, 6 May 1994.');
+  if (isPhoto) lines.push('📷 My earliest picture - with Granddad and my elder sister Florence, 6 May 1994.');
   el.addEventListener('mouseenter', () => {
+    clearTimeout(hideTimer);
     tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (isPhoto ? '<br><img src="images/earliest-photo.jpg" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
     tip.style.display = 'block';
   });
@@ -94,10 +100,14 @@ for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 7)) {
     tip.style.left = Math.min(window.innerWidth - 330, e.clientX + 14) + 'px';
     tip.style.top = (e.clientY + 14) + 'px';
   });
-  el.addEventListener('mouseleave', () => tip.style.display = 'none');
+  el.addEventListener('mouseleave', () => { hideTimer = setTimeout(() => tip.style.display = 'none', 400); });
+  if (isLetter) el.addEventListener('click', () => { window.open('images/mom-letter.jpg', '_blank'); tip.style.display = 'none'; });
   grid.appendChild(el);
   n++;
 }
+let tipHideTimer;
+tip.addEventListener('mouseenter', () => { clearTimeout(tipHideTimer); clearTimeout(hideTimer); });
+tip.addEventListener('mouseleave', () => { tipHideTimer = setTimeout(() => tip.style.display = 'none', 200); });
 </script>
 </body>
 </html>

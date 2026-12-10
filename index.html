@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Life in Weeks.</title>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{overflow-x:hidden;max-width:100%}
+  body{margin:0;background:#FFFEFA;color:#3B3B6B;font-family:"Space Mono",ui-monospace,monospace;min-height:100vh}
+  header{padding:28px 20px 0;max-width:1100px;margin:0 auto;width:100%}
+  h1{font-family:"Permanent Marker",cursive;font-size:clamp(28px, 6.5vw, 72px);line-height:.9;margin:25px 0 0;color:#304D6D;font-weight:400;white-space:nowrap}
+  .intro-wrap{margin:45px 0}
+  .intro{font-size:14px;line-height:1.7;color:#3B3B6B;max-width:720px;margin:0}
+  .intro + .intro{margin-top:12px}
+  .intro a{color:#304D6D}
+  main{max-width:1100px;margin:0 auto;padding:0 20px 40px;width:100%}
+  #grid{display:flex;flex-wrap:wrap;gap:4px;align-items:center;width:100%}
+  .week{width:clamp(13px, 2vw, 22px);height:clamp(13px, 2vw, 22px);border-radius:7px;border:2px solid #AEA434;background:#fff;cursor:pointer;flex:0 0 auto}
+  .week:hover{outline:3px solid #AEA434;outline-offset:1px}
+  .week.current{background:#FFD93D;border-color:#E8A87C}
+  .birthday{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 8px;font-size:clamp(9px, 1.4vw, 12px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
+  .photo{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 6px;font-size:clamp(9px, 1.4vw, 12px);display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap}
+  #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;max-width:320px;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  #tip b{font-size:13px}
+  @media(max-width:640px){h1{font-size:clamp(24px, 7vw, 36px)}header{padding:20px 16px 14px}main{padding:12px 16px 32px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>My Life in Weeks.</h1>
+  <div class="intro-wrap">
+    <p class="intro">Hey, it's Tiffany.</p>
+    <p class="intro">Each box here is one week of my life. I jot down the moments that matter, happy or hard, because they’re the ones that quietly steer a life. I love to visualize the beauty of going through one's life, meaningful life events, and to remember that my time here is finite. Inspired by <a href="https://waitbutwhy.com/2014/05/life-weeks.html">this post</a> by Tim Urban.</p>
+  </div>
+</header>
+<main>
+  <div id="grid"></div>
+</main>
+<div id="tip"></div>
+<script>
+const start = new Date(1994, 3, 20);
+const today = new Date();
+const end = new Date(2034, 11, 31);
+const grid = document.getElementById('grid');
+const tip = document.getElementById('tip');
+
+// Palette, one colour per decade
+const decade = [
+  {fill:'#FEBAED', border:'#D96AB0'}, // 0s - Sorbet
+  {fill:'#FF6C1F', border:'#D94E00'}, // teens - Tangerine
+  {fill:'#AEA434', border:'#7A7A24'}, // 20s - Palm Leaf
+  {fill:'#76B3D0', border:'#4A8AB8'}, // 30s - Pool
+  {fill:'#FDB52A', border:'#D98A00'}, // 40s - Sunshine
+];
+const future = {fill:'#DCEEF7', border:'#76B3D0'};
+const current = {fill:'#FFD93D', border:'#E8A87C'};
+const whiteTextOn = [];
+
+function fmt(d){ return d.toISOString().slice(0, 10); }
+
+let n = 0;
+for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 7)) {
+  const date = new Date(d);
+  const year = date.getFullYear();
+  const age = year - 1994;
+  const bday = new Date(year, 3, 20);
+  const isBirthday = date <= bday && bday < new Date(date.getTime() + 7 * 86400000);
+  const isBorn = fmt(date) === '1994-04-20';
+  const isPhoto = fmt(date) === '1994-05-04';
+  const isFuture = date > today;
+  const isCurrent = date <= today && new Date(date.getTime() + 7 * 86400000) > today;
+  const el = document.createElement('div');
+  el.className = 'week' + (isBirthday ? ' birthday' : '') + (isCurrent ? ' current' : '') + (isPhoto ? ' photo' : '');
+  const dec = decade[Math.min(Math.floor(age / 10), decade.length - 1)];
+  if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
+  else if (isFuture) { el.style.background = future.fill + '66'; el.style.borderColor = future.border; }
+  else { el.style.background = dec.fill + '66'; el.style.borderColor = dec.border; }
+  if (isBirthday) el.textContent = age === 0 ? '✨ I entered the world' : '🎂 ' + age + ' in ' + year;
+  if (isPhoto) el.textContent = '📷';
+  if (isBirthday && whiteTextOn.includes(dec.fill)) el.style.color = '#FFFFFF';
+  const lines = ['Week ' + n + ' / ' + fmt(date)];
+  if (isBorn) lines.push('📍 Hong Kong - Canossa Hospital');
+  if (isPhoto) lines.push('📍 Sai Wan (first home!), Hong Kong');
+  if (isBirthday) lines.push(age === 0 ? '✨ I entered the world' : '🎂 ' + age + ' in ' + year);
+  if (isBorn) lines.push('Happily began life at Canossa Hospital in Hong Kong - a place my mom, an ex-Catholic who went to Canossa school, felt close to. Dad bought Mom a stained-glass lamp - a “Tiffany Lamp” - as a push gift, a pun on my name. And my uncle, an oral and maxillofacial surgeon at the hospital, kept popping over to check on us.');
+  if (isPhoto) lines.push('📷 My earliest picture - with Granddad and my elder sister, 6 May 1994.');
+  el.addEventListener('mouseenter', () => {
+    tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (isPhoto ? '<br><img src="images/earliest-photo.jpg" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
+    tip.style.display = 'block';
+  });
+  el.addEventListener('mousemove', e => {
+    tip.style.left = Math.min(window.innerWidth - 330, e.clientX + 14) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  });
+  el.addEventListener('mouseleave', () => tip.style.display = 'none');
+  grid.appendChild(el);
+  n++;
+}
+</script>
+</body>
+</html>

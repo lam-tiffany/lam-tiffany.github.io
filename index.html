@@ -77,19 +77,20 @@ const whiteTextOn = [];
 function fmt(d){ return d.toISOString().slice(0, 10); }
 
 // Content lives in events.md, not in this file.
-// One block per event, separated by a line that is just ---.
+// One block per event, separated by a line that is just ***.
+// Fields are "- key: value" bullet lines at the top of a block,
 // Fields are "key: value" lines at the top of a block,
 // then a blank line, then the description.
 function parseEvents(text){
   const events = [];
   text = text.replace(/<!--[\s\S]*?-->/g, '');
-  const blocks = text.split(/^---\s*$/m).map(b => b.trim()).filter(Boolean);
+  const blocks = text.split(/^(\*\*\*|---)\s*$/m).map(b => b.trim()).filter(Boolean);
   for (const block of blocks) {
     const lines = block.split('\n');
     const ev = {text: ''};
     let i = 0;
     for (; i < lines.length; i++) {
-      const m = lines[i].match(/^([a-z]+):\s*(.*)$/);
+      const m = lines[i].match(/^(?:-\s*)?([a-z]+):\s*(.*)$/);
       if (!m) break;
       ev[m[1]] = m[2].trim();
     }

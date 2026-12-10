@@ -136,6 +136,8 @@ let tipHideTimer;
 tip.addEventListener('click', e => { if (e.target.id === 'tip-link') { const evDate = tip.dataset.event; const ev = byDateGlobal[evDate]; if (ev && ev.link) window.open(ev.link, '_blank'); } });
 tip.addEventListener('mouseenter', () => { clearTimeout(tipHideTimer); clearTimeout(hideTimer); });
 tip.addEventListener('mouseleave', () => { tipHideTimer = setTimeout(() => tip.style.display = 'none', 200); });
+// Tap / click outside the tooltip (or any week box) closes it - mainly for mobile
+document.addEventListener('click', e => { if (!e.target.closest('#tip') && !e.target.closest('.week')) tip.style.display = 'none'; });
 
 fetch('events.md')
   .then(r => { if (!r.ok) throw new Error('events.md not found'); return r.text(); })

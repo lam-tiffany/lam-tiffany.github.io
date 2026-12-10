@@ -25,13 +25,9 @@
   #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;max-width:320px;pointer-events:auto;box-shadow:0 8px 24px rgba(0,0,0,.25)}
   #tip a{color:#FFFFFF;text-decoration:underline;cursor:pointer}
   #tip b{font-size:13px}
-  #modal{position:fixed;inset:0;z-index:20;display:none;background:rgba(48,77,109,.85);overflow:auto;padding:16px}
-  #modal.open{display:block}
-  .modal-box{max-width:560px;margin:24px auto;background:#FFFEFA;border-radius:12px;padding:20px}
-  .modal-box img{width:100%;border-radius:8px;margin-top:8px}
-  .modal-box p{font-size:14px;line-height:1.7;color:#3B3B6B;margin:8px 0}
-  .modal-box a{color:#304D6D}
-  #modal-close{display:block;margin:0 0 12px auto;background:#304D6D;color:#fff;border:0;border-radius:999px;padding:8px 16px;font-family:"Space Mono",monospace;cursor:pointer}
+  #tip-backdrop{position:fixed;inset:0;z-index:9;display:none;background:rgba(48,77,109,.15)}
+  #tip-backdrop.show{display:block}
+  @media(min-width:641px){#tip-backdrop{display:none !important}}
   @media(max-width:640px){h1{font-size:clamp(24px, 7vw, 36px)}header{padding:20px 16px 14px}main{padding:12px 16px 32px}
   #tip{left:12px !important;right:12px;top:auto !important;bottom:12px;max-width:none;max-height:55vh;overflow-y:auto}}
 </style>
@@ -48,23 +44,21 @@
   <div id="grid"></div>
 </main>
 <div id="tip"></div>
-<div id="modal"><div class="modal-box"><button type="button" id="modal-close">Close</button><div id="modal-content"></div></div></div>
+<div id="tip-backdrop"></div>
 <script>
 const start = new Date(1994, 3, 20);
 const today = new Date();
 const end = new Date(2094, 11, 31);
 const grid = document.getElementById('grid');
 const tip = document.getElementById('tip');
-const modal = document.getElementById('modal');
-const modalContent = document.getElementById('modal-content');
+const backdrop = document.getElementById('tip-backdrop');
 function isMobile(){ return window.innerWidth <= 640 || window.matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window; }
-function openModal(lines, ev){
-  modalContent.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<p>' + l + '</p>').join('') + (ev && ev.link ? '<p><a href="' + ev.link + '" target="_blank" rel="noopener">Open the full letter image</a></p>' : '') + (ev && ev.image ? '<img src="' + ev.image + '" alt="" onerror="this.style.display=\'none\'">' : '');
-  tip.style.display = 'none';
-  modal.classList.add('open');
-}
-document.getElementById('modal-close').addEventListener('click', () => modal.classList.remove('open'));
-modal.addEventListener('click', e => { if (e.target.id === 'modal') modal.classList.remove('open'); });
+function showTip(){ tip.style.display = 'block'; if (isMobile()) backdrop.classList.add('show'); }
+function hideTip(){ tip.style.display = 'none'; backdrop.classList.remove('show'); }
+// Backdrop tap closes the sheet - a real element, so iOS reliably fires the tap,
+// unlike a document click on plain background.
+backdrop.addEventListener('click', hideTip);
+backdrop.addEventListener('touchend', hideTip);
 let hideTimer;
 
 // Palette, one colour per decade
@@ -134,18 +128,17 @@ function buildGrid(events){
     if (ev && ev.text) lines.push(ev.text);
     if (isBirthday && !ev) lines.push('🎂 ' + age + ' in ' + year);
     el.addEventListener('mouseenter', () => {
-      if (isMobile()) return;
       clearTimeout(hideTimer);
       tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (ev && ev.link ? '<br><a id="tip-link">Open the full letter image</a>' : '') + (ev && ev.image ? '<br><img src="' + ev.image + '" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
       tip.dataset.event = ev ? ev.date : '';
-      tip.style.display = 'block';
+      showTip();
     });
     el.addEventListener('mousemove', e => {
       tip.style.left = Math.min(window.innerWidth - 330, e.clientX + 14) + 'px';
       tip.style.top = (e.clientY + 14) + 'px';
     });
-    el.addEventListener('mouseleave', () => { hideTimer = setTimeout(() => tip.style.display = 'none', 400); });
-    el.addEventListener('click', () => { if (isMobile()) { if (ev || isBirthday) { openModal(lines, ev); } else { modal.classList.remove('open'); tip.innerHTML = '<b>' + lines[0] + '</b>'; tip.dataset.event = ''; tip.style.display = 'block'; } } else if (ev && ev.link) { window.open(ev.link, '_blank'); tip.style.display = 'none'; } });
+    el.addEventListener('mouseleave', () => { hideTimer = setTimeout(hideTip, 400); });
+    el.addEventListener('click', () => { if (isMobile()) { showTip(); } else if (ev && ev.link) { window.open(ev.link, '_blank'); hideTip(); } });
     grid.appendChild(el);
     n++;
   }
@@ -154,9 +147,9 @@ function buildGrid(events){
 let tipHideTimer;
 tip.addEventListener('click', e => { if (e.target.id === 'tip-link') { const evDate = tip.dataset.event; const ev = byDateGlobal[evDate]; if (ev && ev.link) window.open(ev.link, '_blank'); } });
 tip.addEventListener('mouseenter', () => { clearTimeout(tipHideTimer); clearTimeout(hideTimer); });
-tip.addEventListener('mouseleave', () => { tipHideTimer = setTimeout(() => tip.style.display = 'none', 200); });
+tip.addEventListener('mouseleave', () => { tipHideTimer = setTimeout(hideTip, 200); });
 // Tap / click outside the tooltip (or any week box) closes it - mainly for mobile
-document.addEventListener('click', e => { if (!e.target.closest('#tip') && !e.target.closest('.week')) tip.style.display = 'none'; });
+document.addEventListener('click', e => { if (!e.target.closest('#tip') && !e.target.closest('.week')) hideTip(); });
 
 fetch('events.md')
   .then(r => { if (!r.ok) throw new Error('events.md not found'); return r.text(); })

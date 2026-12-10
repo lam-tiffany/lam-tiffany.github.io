@@ -84,7 +84,7 @@ function fmt(d){ return d.toISOString().slice(0, 10); }
 function parseEvents(text){
   const events = [];
   text = text.replace(/<!--[\s\S]*?-->/g, '');
-  const blocks = text.split(/^(\*\*\*|---)\s*$/m).map(b => b.trim()).filter(Boolean);
+  const blocks = text.split(/^(?:\*\*\*|---)\s*$/m).map(b => b.trim()).filter(Boolean);
   for (const block of blocks) {
     const lines = block.split('\n');
     const ev = {text: ''};

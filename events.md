@@ -1,24 +1,25 @@
-# Life events
-#
-# This is where all the content lives. The page template (index.html)
-# only draws the grid - it never contains your stories.
-#
-# To add a new event, copy one block below, paste it at the end,
-# and change the fields. Then commit this file and index.html
-# stays untouched.
-#
-# Each block starts with a line that is just: ---
-# Then one field per line:
-#   date:     YYYY-MM-DD - the week this event goes on is the week
-#             that contains this date
-#   icon:     emoji shown in the grid box, e.g. 📷 or ✨
-#   title:    short line shown in the hover tooltip
-#   location: shown under the Week heading in the tooltip (optional)
-#   image:    path to a photo shown in the tooltip (optional)
-#   link:     clicking the box opens this in a new tab (optional)
-# Then a blank line, then the description - as many lines as you like.
-# The description is shown in the tooltip, under the title.
-#
+<!--
+  Life events
+
+  This is where all the content lives. The page template (index.html)
+  only draws the grid - it never contains your stories.
+
+  To add a new event, copy one block below, paste it at the end,
+  and change the fields. Then commit this file and index.html
+  stays untouched.
+
+  Each block starts with a line that is just: ---
+  Then one field per line:
+    date:     YYYY-MM-DD - the week this event goes on is the week
+              that contains this date
+    icon:     emoji shown in the grid box, e.g. 📷 or ✨
+    title:    short line shown in the hover tooltip
+    location: shown under the Week heading in the tooltip (optional)
+    image:    path to a photo shown in the tooltip (optional)
+    link:     clicking the box opens this in a new tab (optional)
+  Then a blank line, then the description - as many lines as you like.
+  The description is shown in the tooltip, under the title.
+-->
 ---
 date: 1994-04-20
 icon: ✨

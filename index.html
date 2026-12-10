@@ -56,7 +56,7 @@ const decade = [
   {fill:'#76B3D0', border:'#4A8AB8'}, // 30s - Pool
   {fill:'#FDB52A', border:'#D98A00'}, // 40s - Sunshine
 ];
-const future = {fill:'#DCEEF7', border:'#76B3D0'};
+const future = {fill:'#E5E5E5', border:'#C9C9C9'};
 const current = {fill:'#FFD93D', border:'#E8A87C'};
 const whiteTextOn = [];
 
@@ -103,7 +103,7 @@ function buildGrid(events){
     el.className = 'week' + (isBirthday ? ' birthday' : '') + (isCurrent ? ' current' : '') + (ev ? ' event' : '');
     const dec = decade[Math.floor(age / 10) % decade.length];
     if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
-    else if (isFuture) { el.style.background = future.fill + '66'; el.style.borderColor = future.border; }
+    else if (isFuture) { el.style.background = future.fill + '33'; el.style.borderColor = future.border; }
     else { el.style.background = dec.fill + '66'; el.style.borderColor = dec.border; }
     if (isBirthday) el.textContent = age === 0 && ev ? ev.icon + ' ' + ev.title : '🎂 ' + age + ' in ' + year;
     if (ev && !isBirthday) el.textContent = ev.icon;

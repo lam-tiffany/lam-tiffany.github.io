@@ -31,6 +31,7 @@ Happily began life at Canossa Hospital in Hong Kong - a place my mom, an ex-Cath
 date: 1994-04-27
 icon: 📷
 title: Mom wrote about my birth in a letter to her nieces (my cousins) in Vancouver.
+label: Mom's letter
 link: images/mom-letter.jpg
 
 👉 Click this box to open the full letter image
@@ -38,6 +39,15 @@ link: images/mom-letter.jpg
 date: 1994-05-04
 icon: 📷
 title: My earliest picture - with Granddad and my elder sister Florence, 6 May 1994.
+label: My earliest picture
 location: Hong Kong - Sai Wan home (first home!)
 image: images/earliest-photo.jpg
 ---
+---
+date: 1997-10-15
+icon: 🤕
+title: I broke my left arm
+location: Hong Kong - Sai Wan
+image: images/broken-arm.jpg
+
+Sometime when I was 3. I jumped off a window ledge, pretending to be Superman landing on the ground, and broke my left arm. I was quite naughty - I kept slipping my arm out of the sling whenever no adults were looking.

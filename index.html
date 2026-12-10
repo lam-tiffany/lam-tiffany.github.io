@@ -53,7 +53,7 @@ const grid = document.getElementById('grid');
 const tip = document.getElementById('tip');
 const backdrop = document.getElementById('tip-backdrop');
 function isMobile(){ return window.innerWidth <= 640 || window.matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window; }
-function showTip(){ tip.style.display = 'block'; if (isMobile()) backdrop.classList.add('show'); }
+function showTip(){ clearTimeout(hideTimer); clearTimeout(tipHideTimer); tip.style.display = 'block'; if (isMobile()) backdrop.classList.add('show'); }
 function hideTip(){ tip.style.display = 'none'; backdrop.classList.remove('show'); }
 // Backdrop tap closes the sheet - a real element, so iOS reliably fires the tap,
 // unlike a document click on plain background.
@@ -137,7 +137,7 @@ function buildGrid(events){
       tip.style.left = Math.min(window.innerWidth - 330, e.clientX + 14) + 'px';
       tip.style.top = (e.clientY + 14) + 'px';
     });
-    el.addEventListener('mouseleave', () => { hideTimer = setTimeout(hideTip, 400); });
+    el.addEventListener('mouseleave', () => { if (isMobile()) return; hideTimer = setTimeout(hideTip, 400); });
     el.addEventListener('click', () => { if (isMobile()) { showTip(); } else if (ev && ev.link) { window.open(ev.link, '_blank'); hideTip(); } });
     grid.appendChild(el);
     n++;
@@ -147,7 +147,7 @@ function buildGrid(events){
 let tipHideTimer;
 tip.addEventListener('click', e => { if (e.target.id === 'tip-link') { const evDate = tip.dataset.event; const ev = byDateGlobal[evDate]; if (ev && ev.link) window.open(ev.link, '_blank'); } });
 tip.addEventListener('mouseenter', () => { clearTimeout(tipHideTimer); clearTimeout(hideTimer); });
-tip.addEventListener('mouseleave', () => { tipHideTimer = setTimeout(hideTip, 200); });
+tip.addEventListener('mouseleave', () => { if (isMobile()) return; tipHideTimer = setTimeout(hideTip, 200); });
 // Tap / click outside the tooltip (or any week box) closes it - mainly for mobile
 document.addEventListener('click', e => { if (!e.target.closest('#tip') && !e.target.closest('.week')) hideTip(); });
 

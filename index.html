@@ -21,7 +21,7 @@
   .week:hover{outline:3px solid #AEA434;outline-offset:1px}
   .week.current{background:#FFD93D;border-color:#E8A87C}
   .birthday{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 8px;font-size:clamp(9px, 1.4vw, 12px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
-  .photo{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 6px;font-size:clamp(9px, 1.4vw, 12px);display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap}
+  .photo,.event{width:auto;height:auto;min-height:clamp(20px, 2.6vw, 24px);padding:2px 6px;font-size:clamp(9px, 1.4vw, 12px);display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap}
   #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;max-width:320px;pointer-events:auto;box-shadow:0 8px 24px rgba(0,0,0,.25)}
   #tip a{color:#FFFFFF;text-decoration:underline;cursor:pointer}
   #tip b{font-size:13px}
@@ -62,52 +62,81 @@ const whiteTextOn = [];
 
 function fmt(d){ return d.toISOString().slice(0, 10); }
 
-let n = 0;
-for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 7)) {
-  const date = new Date(d);
-  const year = date.getFullYear();
-  const age = year - 1994;
-  const bday = new Date(year, 3, 20);
-  const isBirthday = date <= bday && bday < new Date(date.getTime() + 7 * 86400000);
-  const isBorn = fmt(date) === '1994-04-20';
-  const isLetter = fmt(date) === '1994-04-27';
-  const isPhoto = fmt(date) === '1994-05-04';
-  const isFuture = date > today;
-  const isCurrent = date <= today && new Date(date.getTime() + 7 * 86400000) > today;
-  const el = document.createElement('div');
-  el.className = 'week' + (isBirthday ? ' birthday' : '') + (isCurrent ? ' current' : '') + ((isPhoto || isLetter) ? ' photo' : '');
-  const dec = decade[Math.min(Math.floor(age / 10), decade.length - 1)];
-  if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
-  else if (isFuture) { el.style.background = future.fill + '66'; el.style.borderColor = future.border; }
-  else { el.style.background = dec.fill + '66'; el.style.borderColor = dec.border; }
-  if (isBirthday) el.textContent = age === 0 ? '✨ I entered the world' : '🎂 ' + age + ' in ' + year;
-  if (isPhoto) el.textContent = '📷';
-  if (isLetter) el.textContent = '📷';
-  if (isBirthday && whiteTextOn.includes(dec.fill)) el.style.color = '#FFFFFF';
-  const lines = ['Week ' + n + ' / ' + fmt(date)];
-  if (isBorn) lines.push('📍 Hong Kong - Canossa Hospital');
-  if (isPhoto) lines.push('📍 Hong Kong - Sai Wan home (first home!)');
-  if (isLetter) lines.push('📷 Mom wrote about my birth in a letter to her nieces (my cousins) in Vancouver. 👉 Click this box to open the full letter image');
-  if (isBirthday) lines.push(age === 0 ? '✨ I entered the world' : '🎂 ' + age + ' in ' + year);
-  if (isBorn) lines.push('Happily began life at Canossa Hospital in Hong Kong - a place my mom, an ex-Catholic who went to Canossa school, felt close to. Dad bought Mom a stained-glass lamp - a “Tiffany Lamp” - as a push gift, a pun on my name. And my uncle, an oral and maxillofacial surgeon at the hospital, kept popping over to check on us.');
-  if (isPhoto) lines.push('📷 My earliest picture - with Granddad and my elder sister Florence, 6 May 1994.');
-  el.addEventListener('mouseenter', () => {
-    clearTimeout(hideTimer);
-    tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (isPhoto ? '<br><img src="images/earliest-photo.jpg" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
-    tip.style.display = 'block';
-  });
-  el.addEventListener('mousemove', e => {
-    tip.style.left = Math.min(window.innerWidth - 330, e.clientX + 14) + 'px';
-    tip.style.top = (e.clientY + 14) + 'px';
-  });
-  el.addEventListener('mouseleave', () => { hideTimer = setTimeout(() => tip.style.display = 'none', 400); });
-  if (isLetter) el.addEventListener('click', () => { window.open('images/mom-letter.jpg', '_blank'); tip.style.display = 'none'; });
-  grid.appendChild(el);
-  n++;
+// Content lives in events.md, not in this file.
+// One block per event, separated by a line that is just ---.
+// Fields are "key: value" lines at the top of a block,
+// then a blank line, then the description.
+function parseEvents(text){
+  const events = [];
+  const blocks = text.split(/^---\s*$/m).map(b => b.trim()).filter(Boolean);
+  for (const block of blocks) {
+    const lines = block.split('\n');
+    const ev = {text: ''};
+    let i = 0;
+    for (; i < lines.length; i++) {
+      const m = lines[i].match(/^([a-z]+):\s*(.*)$/);
+      if (!m) break;
+      ev[m[1]] = m[2].trim();
+    }
+    ev.text = lines.slice(i).join('\n').trim();
+    if (ev.date) events.push(ev);
+  }
+  return events;
 }
+
+function buildGrid(events){
+  const byDate = {};
+  for (const ev of events) byDate[ev.date] = ev;
+  let n = 0;
+  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 7)) {
+    const date = new Date(d);
+    const year = date.getFullYear();
+    const age = year - 1994;
+    const bday = new Date(year, 3, 20);
+    const isBirthday = date <= bday && bday < new Date(date.getTime() + 7 * 86400000);
+    const ev = byDate[fmt(date)];
+    const isFuture = date > today;
+    const isCurrent = date <= today && new Date(date.getTime() + 7 * 86400000) > today;
+    const el = document.createElement('div');
+    el.className = 'week' + (isBirthday ? ' birthday' : '') + (isCurrent ? ' current' : '') + (ev ? ' event' : '');
+    const dec = decade[Math.min(Math.floor(age / 10), decade.length - 1)];
+    if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
+    else if (isFuture) { el.style.background = future.fill + '66'; el.style.borderColor = future.border; }
+    else { el.style.background = dec.fill + '66'; el.style.borderColor = dec.border; }
+    if (isBirthday) el.textContent = age === 0 && ev ? ev.icon + ' ' + ev.title : '🎂 ' + age + ' in ' + year;
+    if (ev && !isBirthday) el.textContent = ev.icon;
+    if (isBirthday && whiteTextOn.includes(dec.fill)) el.style.color = '#FFFFFF';
+    const lines = ['Week ' + n + ' / ' + fmt(date)];
+    if (ev && ev.location) lines.push('📍 ' + ev.location);
+    if (ev) lines.push(ev.icon + ' ' + ev.title);
+    if (ev && ev.text) lines.push(ev.text);
+    if (isBirthday && !ev) lines.push('🎂 ' + age + ' in ' + year);
+    el.addEventListener('mouseenter', () => {
+      clearTimeout(hideTimer);
+      tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (ev && ev.image ? '<br><img src="' + ev.image + '" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
+      tip.style.display = 'block';
+    });
+    el.addEventListener('mousemove', e => {
+      tip.style.left = Math.min(window.innerWidth - 330, e.clientX + 14) + 'px';
+      tip.style.top = (e.clientY + 14) + 'px';
+    });
+    el.addEventListener('mouseleave', () => { hideTimer = setTimeout(() => tip.style.display = 'none', 400); });
+    if (ev && ev.link) el.addEventListener('click', () => { window.open(ev.link, '_blank'); tip.style.display = 'none'; });
+    grid.appendChild(el);
+    n++;
+  }
+}
+
 let tipHideTimer;
 tip.addEventListener('mouseenter', () => { clearTimeout(tipHideTimer); clearTimeout(hideTimer); });
 tip.addEventListener('mouseleave', () => { tipHideTimer = setTimeout(() => tip.style.display = 'none', 200); });
+
+fetch('events.md')
+  .then(r => { if (!r.ok) throw new Error('events.md not found'); return r.text(); })
+  .then(text => buildGrid(parseEvents(text)))
+  .catch(() => {
+    grid.innerHTML = '<p>Could not load events.md. If you opened this file directly, serve the folder over http instead, e.g. <code>python3 -m http.server</code> in this folder, then open http://localhost:8000</p>';
+  });
 </script>
 </body>
 </html>

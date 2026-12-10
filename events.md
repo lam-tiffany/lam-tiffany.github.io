@@ -24,14 +24,14 @@ date: 1994-04-20
 icon: ✨
 title: I entered the world
 location: Hong Kong - Canossa Hospital
----
+
 Happily began life at Canossa Hospital in Hong Kong - a place my mom, an ex-Catholic who went to Canossa school, felt close to. Dad bought Mom a stained-glass lamp - a "Tiffany Lamp" - as a push gift, a pun on my name. And my uncle, an oral and maxillofacial surgeon at the hospital, kept popping over to check on us.
 ---
 date: 1994-04-27
 icon: 📷
 title: Mom wrote about my birth in a letter to her nieces (my cousins) in Vancouver.
 link: images/mom-letter.jpg
----
+
 👉 Click this box to open the full letter image
 ---
 date: 1994-05-04

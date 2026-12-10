@@ -80,6 +80,7 @@ function parseEvents(text){
     }
     ev.text = lines.slice(i).join('\n').trim();
     if (ev.date) events.push(ev);
+    else if (ev.text && events.length && !events[events.length - 1].text) events[events.length - 1].text = ev.text;
   }
   return events;
 }

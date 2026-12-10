@@ -33,7 +33,7 @@ Happily began life at Canossa Hospital in Hong Kong - a place my mom, an ex-Cath
 date: 1994-04-27
 icon: 📷
 title: Mom's letter
-link: images/mom-letter.jpg
+image: images/mom-letter.jpg
 
 Mom wrote about my birth in a letter to her nieces (my cousins) in Vancouver.
 👉 Click this box to open the full letter image

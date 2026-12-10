@@ -43,7 +43,7 @@
 <script>
 const start = new Date(1994, 3, 20);
 const today = new Date();
-const end = new Date(2034, 11, 31);
+const end = new Date(2094, 11, 31);
 const grid = document.getElementById('grid');
 const tip = document.getElementById('tip');
 let hideTimer;
@@ -101,7 +101,7 @@ function buildGrid(events){
     const isCurrent = date <= today && new Date(date.getTime() + 7 * 86400000) > today;
     const el = document.createElement('div');
     el.className = 'week' + (isBirthday ? ' birthday' : '') + (isCurrent ? ' current' : '') + (ev ? ' event' : '');
-    const dec = decade[Math.min(Math.floor(age / 10), decade.length - 1)];
+    const dec = decade[Math.floor(age / 10) % decade.length];
     if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
     else if (isFuture) { el.style.background = future.fill + '66'; el.style.borderColor = future.border; }
     else { el.style.background = dec.fill + '66'; el.style.borderColor = dec.border; }

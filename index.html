@@ -25,7 +25,8 @@
   #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;max-width:320px;pointer-events:auto;box-shadow:0 8px 24px rgba(0,0,0,.25)}
   #tip a{color:#FFFFFF;text-decoration:underline;cursor:pointer}
   #tip b{font-size:13px}
-  @media(max-width:640px){h1{font-size:clamp(24px, 7vw, 36px)}header{padding:20px 16px 14px}main{padding:12px 16px 32px}}
+  @media(max-width:640px){h1{font-size:clamp(24px, 7vw, 36px)}header{padding:20px 16px 14px}main{padding:12px 16px 32px}
+  #tip{left:12px !important;right:12px;top:auto !important;bottom:12px;max-width:none;max-height:55vh;overflow-y:auto}}
 </style>
 </head>
 <body>
@@ -86,8 +87,9 @@ function parseEvents(text){
   return events;
 }
 
+const byDateGlobal = {};
 function buildGrid(events){
-  const byDate = {};
+  const byDate = byDateGlobal;
   for (const ev of events) byDate[ev.date] = ev;
   let n = 0;
   for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 7)) {
@@ -115,7 +117,8 @@ function buildGrid(events){
     if (isBirthday && !ev) lines.push('🎂 ' + age + ' in ' + year);
     el.addEventListener('mouseenter', () => {
       clearTimeout(hideTimer);
-      tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (ev && ev.image ? '<br><img src="' + ev.image + '" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
+      tip.innerHTML = '<b>' + lines[0] + '</b>' + lines.slice(1).map(l => '<br>' + l).join('') + (ev && ev.link ? '<br><a id="tip-link">Open the full letter image</a>' : '') + (ev && ev.image ? '<br><img src="' + ev.image + '" style="width:100%;border-radius:8px;margin-top:6px" alt="" onerror="this.style.display=\'none\'">' : '');
+      tip.dataset.event = ev ? ev.date : '';
       tip.style.display = 'block';
     });
     el.addEventListener('mousemove', e => {
@@ -123,13 +126,14 @@ function buildGrid(events){
       tip.style.top = (e.clientY + 14) + 'px';
     });
     el.addEventListener('mouseleave', () => { hideTimer = setTimeout(() => tip.style.display = 'none', 400); });
-    if (ev && ev.link) el.addEventListener('click', () => { window.open(ev.link, '_blank'); tip.style.display = 'none'; });
+    if (ev && ev.link) el.addEventListener('click', () => { const isTouch = window.matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window; if (isTouch) { el.dispatchEvent(new Event('mouseenter')); } else { window.open(ev.link, '_blank'); tip.style.display = 'none'; } });
     grid.appendChild(el);
     n++;
   }
 }
 
 let tipHideTimer;
+tip.addEventListener('click', e => { if (e.target.id === 'tip-link') { const evDate = tip.dataset.event; const ev = byDateGlobal[evDate]; if (ev && ev.link) window.open(ev.link, '_blank'); } });
 tip.addEventListener('mouseenter', () => { clearTimeout(tipHideTimer); clearTimeout(hideTimer); });
 tip.addEventListener('mouseleave', () => { tipHideTimer = setTimeout(() => tip.style.display = 'none', 200); });
 

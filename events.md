@@ -73,8 +73,9 @@ Mum had a backup plan. If my sister and I failed to find jobs when we grew up, w
 - date: 2000-08-30
 - icon: 🎒
 - title: Started primary school
+- image: images/primary-school.jpg
 
-School made everyone pick a musical instrument. I picked percussion, somehow. We performed at a school for the deaf once. Not sure what that was about. Mom found it hilarious. They couldn't hear us, so we couldn't be booed.
+I met my forever best friend, Cinzia, on the first day of school. I'm second from the right, and Cinzia is on the far right in this photo. School made everyone pick a musical instrument. I picked percussion, somehow. We performed at a school for the deaf once. Not sure what that was about. Mom found it hilarious. They couldn't hear us, so we couldn't be booed.
 ***
 - date: 2000-12-20
 - icon: 🐶

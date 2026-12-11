@@ -326,6 +326,7 @@ Topical steroid withdrawal broke out on 25 July 2025.
 - date: 2026-01-07
 - icon: ✈️
 - title: Moved to Hong Kong
+- image: images/moved-to-hong-kong.jpg
 
 Moved to Hong Kong on 7 January 2026 to focus on recovering from TSW. Regular doctor visits. It became a slow, precious few months - long days with Florence and her two cats, Kiki and Jiji, catch-ups with my childhood best friend Cinzia, and time with my parents. I helped Florence with her relocation to Taipei. I travelled between Hong Kong, Zhongshan, and Taipei.
 ***

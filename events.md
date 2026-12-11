@@ -118,8 +118,9 @@ Won an award with my teammate for a lantern-themed quiz game we made.
 - date: 2009-11-11
 - icon: 🎧
 - title: Got my yellow iPod nano
+- image: images/ipod-nano.jpg
 
-It had a built-in video camera. I listened to it everywhere, and vlogged with it almost everywhere I went!
+It had a built-in video camera. I listened to it and vlogged with it almost everywhere I went!
 ***
 - date: 2010-06-23
 - icon: 🏠
@@ -253,6 +254,9 @@ Photo taken weeks before she passed.
 - date: 2019-09-11
 - icon: ✈️
 - title: Moved to Vancouver & started at BCIT
+- image: images/blanket-nest.jpg
+
+Stayed at Uncle's apartment. Fought my first Canadian winter from a self-made blanket nest on the floor, while working on schoolwork.
 ***
 - date: 2020-03-11
 - icon: 🎓
@@ -270,13 +274,15 @@ Photo taken weeks before she passed.
 - icon: 🏠
 - title: First home in Vancouver
 - location: Nelson Avenue, Burnaby
+- image: images/first-home-view.jpg
 
-Rented, of course.
+Rented, of course. It was on a high floor. I always loved admiring the view from the balcony.
 ***
 - date: 2021-06-09
 - icon: 🏄
 - title: First time paddleboarding
 - location: Vancouver
+- image: images/paddleboarding.jpg
 ***
 - date: 2021-11-24
 - icon: 🚗

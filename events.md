@@ -30,7 +30,7 @@ Happily began life at Canossa Hospital in Hong Kong. Mom, an ex-Catholic who wen
 ***
 - date: 1994-04-27
 - icon: 📷
-- title: Mom's letter
+- title: Mom's letter about my birth
 - image: images/mom-letter.jpg
 
 Mom wrote about my birth in a letter to her nieces, my cousins in Vancouver.
@@ -74,6 +74,7 @@ Started learning piano sometime when I was 4.
 - date: 2000-12-20
 - icon: 🐶
 - title: Brought Lily home
+- image: images/lily-puppy.jpg
 
 Brought Lily home. My shih tzu puppy. I grew up with her, and I love her.
 ***
@@ -103,12 +104,17 @@ SARS broke out on 27 March 2003. No school till the end of summer. That means...
 - icon: ✈️
 - title: First time away from family
 - location: Munich, Germany
+- image: images/munich-group.jpg
 
 First time away from my family. I was super excited. A one-month homestay in Munich with EF Language school. I explored Munich and some nearby Austrian towns, including Innsbruck. I was too young for Oktoberfest, which seemed terribly unfair at the time.
 ***
 - date: 2011-02-09
 - icon: 🎥
 - title: Made my first YouTube vlog
+***
+- date: 2011-12-14
+- icon: 📱
+- title: My first smartphone
 ***
 - date: 2012-09-12
 - icon: 🎓
@@ -118,16 +124,18 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 ***
 - date: 2014-01-29
 - icon: 🥾
-- title: Began hiking with the university society
+- title: Became an avid hiker
 - image: images/hiking.jpg
+
+Weekly hikes with the university society. Six to eight hours of intense walking in the Peak District. Halfway through every hike, I regretted joining. Too intense. Too exhausting.
 ***
 - date: 2016-06-01
-- icon: ✈️
+- icon: 🇮🇸
 - title: Visited Florence in Iceland
 - location: Iceland - Reykjavik
 - image: images/iceland.jpg
 
-Florence was studying for her Masters in Reykjavik at the time.
+Florence was studying for her Masters in Reykjavik at the time. I joined her at the Chinese restaurant where she worked. We biked around Reykjavik and hiked on volcanoes in Vestmannaeyjar.
 ***
 - date: 2016-06-22
 - icon: 🎓
@@ -136,7 +144,7 @@ Florence was studying for her Masters in Reykjavik at the time.
 ***
 - date: 2016-06-29
 - icon: ✈️
-- title: Moved to Hong Kong
+- title: Moved back to Hong Kong
 ***
 - date: 2016-09-07
 - icon: 💼
@@ -171,7 +179,7 @@ Photo taken weeks before she passed.
 ***
 - date: 2019-06-12
 - icon: 🛶
-- title: Kayak 1, 2 and 3-star awards
+- title: Earned my kayak 1, 2 and 3-star awards
 - image: images/kayak.jpg
 ***
 - date: 2019-09-04
@@ -202,7 +210,7 @@ As a digital literacy trainer to Cantonese-speaking elderly people living in the
 ***
 - date: 2024-01-03
 - icon: 🏠
-- title: New apartment
+- title: Moved into my new apartment
 ***
 - date: 2024-01-10
 - icon: 🏂
@@ -253,17 +261,11 @@ A month of solitude on a remote island in Hong Kong. Cows wandering past while I
 - date: 2026-07-15
 - icon: 🇯🇵
 - title: Started learning Japanese
-
-Started learning Japanese on 16 July 2026.
 ***
 - date: 2026-09-23
 - icon: ✈️
 - title: Moved to Vancouver
-
-Moved to Vancouver on 25 September 2026.
 ***
 - date: 2026-10-28
 - icon: 🏃‍♀️
 - title: Began running
-
-Began running on 29 October 2026.

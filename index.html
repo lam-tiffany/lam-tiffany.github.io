@@ -120,7 +120,7 @@ function buildGrid(events){
     const dec = decade[Math.floor(age / 10) % decade.length];
     if (isCurrent) { el.style.background = current.fill + '66'; el.style.borderColor = current.border; }
     else if (isFuture) { el.style.background = future.fill + '33'; el.style.borderColor = future.border; }
-    else { el.style.background = dec.fill + '33'; el.style.borderColor = dec.border; }
+    else { el.style.background = dec.fill + '26'; el.style.borderColor = dec.border; }
     if (ev) el.textContent = ev.icon + ' ' + ev.title;
     else if (isBirthday) el.textContent = '🎂 ' + age + ' in ' + year;
     if (isBirthday && whiteTextOn.includes(dec.fill)) el.style.color = '#FFFFFF';

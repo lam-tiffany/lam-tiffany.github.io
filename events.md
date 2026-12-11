@@ -23,14 +23,14 @@
 -->
 - date: 1994-04-20
 - icon: ✨
-- title: I entered the world
+- title: I enter the world
 - location: Hong Kong - Canossa Hospital
 
 Happily began life at Canossa Hospital in Hong Kong. Mom, an ex-Catholic who went to Canossa school, felt close to the place. Dad bought Mom a stained-glass lamp - a "Tiffany Lamp" - as a push gift. A pun on my name. My uncle, an oral and maxillofacial surgeon at the hospital, kept popping over to check on us.
 ***
 - date: 1994-04-27
 - icon: 📷
-- title: Mom's letter about my birth
+- title: Mom writes about my birth
 - image: images/mom-letter.jpg
 
 Mom wrote about my birth in a letter to her nieces, my cousins in Vancouver.
@@ -45,7 +45,7 @@ With Granddad and my elder sister Florence. 6 May 1994.
 ***
 - date: 1996-10-16
 - icon: 🩰
-- title: Learned ballet
+- title: I learn ballet
 - location: Hong Kong
 - image: images/ballet.jpg
 
@@ -53,7 +53,7 @@ With my sister. I was third from the left, and my sister was fourth. We said we 
 ***
 - date: 1997-04-02
 - icon: 🤕
-- title: I broke my left arm
+- title: I break my left arm
 - location: Hong Kong - Sai Wan
 - image: images/broken-arm.jpg
 
@@ -61,17 +61,17 @@ Two weeks before my 3rd birthday. I jumped off a window ledge, pretending to be 
 ***
 - date: 1997-06-11
 - icon: 🤸
-- title: Started gymnastics
+- title: I start gymnastics classes
 - image: images/gymnastics.jpg
 ***
 - date: 1997-07-02
 - icon: 🏠
-- title: Moved to Pokfulam
+- title: We move to Pokfulam
 - location: Pokfulam, Hong Kong
 ***
 - date: 1997-09-03
 - icon: 🎒
-- title: Started kindergarten
+- title: I start kindergarten
 - location: Hong Kong - Sacred Heart Canossian Kindergarten
 - image: images/kindergarten.jpg
 
@@ -79,33 +79,33 @@ Started something dreadful that would last for two decades. I didn't know better
 ***
 - date: 1998-10-14
 - icon: 🎹
-- title: Started learning piano
+- title: I start piano lessons
 
 Mum had a backup plan. If my sister and I failed to find jobs when we grew up, we could at least teach piano. So she started us young. I never got anywhere close to teaching piano.
 ***
 - date: 2000-08-30
 - icon: 🎒
-- title: Started primary school
+- title: I start primary school
 - image: images/primary-school.jpg
 
 I met my forever best friend, Cinzia, on the first day of school. I'm second from the right, and Cinzia is on the far right in this photo. School made everyone pick a musical instrument. I picked percussion, somehow. We performed at a school for the deaf once. Not sure what that was about. Mom found it hilarious. They couldn't hear us, so we couldn't be booed.
 ***
 - date: 2000-12-20
 - icon: 🐶
-- title: Brought Lily home
+- title: We adopt Lily
 - image: images/lily-puppy.jpg
 
 Brought Lily home. My shih tzu puppy. I grew up with her, and I love her.
 ***
 - date: 2001-07-11
 - icon: 📺
-- title: Appeared on TV for a charity show
+- title: I appear on the TV
 
 I forgot everything except this: I held Eason Chan's hand while he sang his new hit song "Shall We Talk".
 ***
 - date: 2001-11-14
 - icon: 🎹
-- title: My first & only piano recital
+- title: My first and only piano recital
 - location: Hong Kong - Hong Kong City Hall
 - image: images/piano-recital.jpg
 
@@ -113,7 +113,7 @@ Sometime when I was 7. I played a solo piece. I don't remember which one. I play
 ***
 - date: 2002-01-16
 - icon: 🎤
-- title: Third place in verse speaking
+- title: I come third in verse speaking
 - location: Hong Kong
 - image: images/verse-speaking.jpg
 
@@ -121,41 +121,41 @@ I recited "A Spike of Green" by Barbara Baker. Third place, but the credit goes 
 ***
 - date: 2003-03-26
 - icon: 😷
-- title: SARS outbreak
+- title: SARS breaks out
 
 SARS broke out on 27 March 2003. No school till the end of summer. That means... Yay!
 ***
 - date: 2004-07-14
 - icon: 🎭
-- title: Played in a musical
+- title: I perform in a musical
 ***
 - date: 2006-08-30
 - icon: 🎒
-- title: Started secondary school
+- title: I start secondary school
 
 Joined the school volleyball team.
 ***
 - date: 2008-12-10
 - icon: 🏆
-- title: Won a game development award
+- title: I win a game development award
 
 Won an award with my teammate for a lantern-themed quiz game we made.
 ***
 - date: 2009-11-11
 - icon: 🎧
-- title: Got my yellow iPod nano
+- title: I get my yellow iPod nano
 - image: images/ipod-nano.jpg
 
 It had a built-in video camera. I listened to it and vlogged with it almost everywhere I went!
 ***
 - date: 2010-06-23
 - icon: 🏠
-- title: Moved to South Bay
+- title: We move to South Bay
 - location: South Bay, Hong Kong
 ***
 - date: 2010-07-28
 - icon: ✈️
-- title: First time away from family
+- title: I stay in Germany for a month; First time away from home
 - location: Munich, Germany
 - image: images/munich-group.jpg
 
@@ -163,28 +163,28 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 ***
 - date: 2011-02-09
 - icon: 🎥
-- title: Made my first YouTube vlog
+- title: I make my first YouTube vlog
 ***
 - date: 2011-12-14
 - icon: 📱
-- title: My first smartphone
+- title: I get my first smartphone
 ***
 - date: 2012-06-13
 - icon: 🍔
-- title: First summer job
+- title: I get my first summer job as a hamburger joint waitress
 - location: Stanley, Hong Kong
 
 Worked the whole summer as a promoter and waitress at a hamburger joint. Learned a lot of beer names. Had my first ever beer.
 ***
 - date: 2012-09-12
 - icon: 🎓
-- title: Started my degree at Durham
+- title: First day at Durham University
 - location: Durham, England
 - image: images/durham-card.jpg
 ***
 - date: 2014-01-29
 - icon: 🥾
-- title: Temporarily became an avid hiker
+- title: I briefly become an avid hiker
 - location: Peak District, England
 - image: images/hiking.jpg
 
@@ -192,7 +192,7 @@ Weekly hikes with the university society. Six to eight hours of intense walking 
 ***
 - date: 2015-01-14
 - icon: 🏺
-- title: Learned pottery throwing
+- title: I learn to throw pottery
 - location: Handknitted Pottery Studio, Esh Winning, County Durham
 - image: images/pottery.jpg
 
@@ -200,7 +200,7 @@ Met Hugh, the owner, at the Durham Christmas market. After a few exchanges, he a
 ***
 - date: 2015-06-10
 - icon: 🇨🇭
-- title: First trip with Leona
+- title: My first trip with Leona to Switzerland
 - location: Switzerland - Zurich, Bern, Lucerne, Geneva
 - image: images/switzerland.jpg
 
@@ -208,13 +208,13 @@ I kept snapping pictures of her during our trip together. This is her in the str
 ***
 - date: 2015-08-12
 - icon: 🚲
-- title: Finally learned to balance on a bike
+- title: I finally learn to ride a bike
 
 Then revenge biking. Two to three hours, almost daily, all summer.
 ***
 - date: 2016-06-01
 - icon: 🇮🇸
-- title: Visited Florence in Iceland
+- title: I visit Florence in Iceland
 - location: Iceland - Reykjavik
 - image: images/iceland.jpg
 
@@ -222,100 +222,100 @@ Florence was studying for her Masters in Reykjavik at the time. I joined her at 
 ***
 - date: 2016-06-22
 - icon: 🎓
-- title: Graduated from Durham
+- title: I graduate from Durham with a degree in philosophy & education
 - location: Durham, England
 - image: images/graduation.jpg
 ***
 - date: 2016-06-29
 - icon: ✈️
-- title: Moved back to Hong Kong
+- title: I move back to Hong Kong
 ***
 - date: 2016-07-13
 - icon: 🌸
-- title: Learned ikebana
+- title: I learn ikebana
 - image: images/ikebana.jpg
 
 The hobby lasted three months.
 ***
 - date: 2016-09-07
 - icon: 💼
-- title: Started at Henley & Partners
+- title: First day at Henley & Partners
 ***
 - date: 2017-08-16
 - icon: 🚗
-- title: Passed my driving test
+- title: I pass my driving test
 - location: Hong Kong
 ***
 - date: 2017-09-06
 - icon: 🏥
-- title: Dad went to the emergency room
+- title: Dad goes to the emergency room
 ***
 - date: 2017-10-18
 - icon: 🍳
-- title: Started SundayBrunch@Tiffany's
+- title: I start SundayBrunch@Tiffany's blog
 - image: images/sunday-brunch.jpg
 ***
 - date: 2017-12-20
 - icon: 💼
-- title: Quit Henley & Partners
+- title: Last day at Henley & Partners
 ***
 - date: 2018-01-03
 - icon: 💛
-- title: Started volunteering at a hospice
+- title: I start volunteering at a hospice
 ***
 - date: 2018-01-10
 - icon: 💔
-- title: Lily passed away
+- title: Lily passes away
 - image: images/lily.jpg
 
 Photo taken weeks before she passed.
 ***
 - date: 2018-01-17
 - icon: 📚
-- title: Started part-time tutoring
+- title: I start part-time tutoring
 ***
 - date: 2018-08-15
 - icon: 💼
-- title: Started at Boxful
+- title: First day at Boxful
 ***
 - date: 2019-02-13
 - icon: ✍️
-- title: Learned Tibetan
+- title: I learn Tibetan
 - image: images/tibetan.jpg
 
 Dreamt of moving to Tibet, but the dream didn't last too long.
 ***
 - date: 2019-06-12
 - icon: 🛶
-- title: Earned my kayak 1, 2 and 3-star awards
+- title: I earn my kayak 1, 2 and 3-star awards
 - image: images/kayak.jpg
 ***
 - date: 2019-09-04
 - icon: 💼
-- title: Quit Boxful
+- title: Last day at Boxful
 ***
 - date: 2019-09-11
 - icon: ✈️
-- title: Moved to Vancouver & started at BCIT
+- title: I move to Vancouver; First day at BCIT
 - image: images/blanket-nest.jpg
 
 Stayed at Uncle's apartment. Fought my first Canadian winter from a self-made blanket nest on the floor, while working on schoolwork.
 ***
 - date: 2020-03-11
 - icon: 🎓
-- title: Graduated from BCIT
+- title: I graduate from BCIT with a certificate in UX/UI and frontend development
 ***
 - date: 2020-03-18
 - icon: 😷
-- title: Covid outbreak
+- title: Covid breaks out
 ***
 - date: 2020-04-15
 - icon: 💼
-- title: Started at FutureFit AI
+- title: First day at FutureFit AI; Become a software engineer and learn to become full-stack on the job
 ***
 - date: 2020-06-10
 - icon: 🏠
-- title: First home in Vancouver
+- title: I move into my first home in Nelson Ave
 - location: Nelson Avenue, Burnaby
 - image: images/first-home-view.jpg
 
@@ -323,66 +323,66 @@ Rented, of course. It was on a high floor. I always loved admiring the view from
 ***
 - date: 2021-06-09
 - icon: 🏄
-- title: First time paddleboarding
+- title: I try paddleboarding for the first time
 - location: Vancouver
 - image: images/paddleboarding.jpg
 ***
 - date: 2021-11-24
 - icon: 🚗
-- title: Passed my driving test in Vancouver
+- title: I pass my driving test in Vancouver
 - location: Vancouver
 
 Second attempt!
 ***
 - date: 2022-07-13
 - icon: 💛
-- title: Started volunteering @ Mount Pleasant
+- title: I start volunteering at Mount Pleasant
 
 As a digital literacy trainer to Cantonese-speaking elderly people living in the neighbourhood. Made a new friend, who was the program coordinator at the time, Lemuel.
 ***
 - date: 2024-01-03
 - icon: 🏠
-- title: Moved into my new apartment
+- title: I move to Boundary Road
 - location: Boundary Road, Vancouver
 - image: images/apartment.jpg
 ***
 - date: 2024-01-10
 - icon: 🏂
-- title: First time snowboarding
+- title: I try snowboarding for the first time
 - location: Vancouver - Grouse Mountain
 - image: images/snowboarding.jpg
 ***
 - date: 2025-07-16
 - icon: 👋
-- title: Left FutureFit AI
+- title: Last day at FutureFit AI
 ***
 - date: 2025-07-23
 - icon: 🤕
-- title: TSW outbreak
+- title: I get sick with TSW
 
 Most challenging time in my life. One month bedridden, three months homebound. Physically intense and mentally soul-crushing. I learned so much about nutrition and holistic wellness during this period, and felt how supportive my friends and family are. During my homebound days, I promised myself when I get better, I would live my life to the fullest and always put health first.
 ***
 - date: 2025-08-13
 - icon: 🥁
-- title: Started learning tongue drum
+- title: I start learning the tongue drum
 ***
 - date: 2026-01-07
 - icon: ✈️
-- title: Moved to Hong Kong
+- title: I move to Hong Kong
 - image: images/moved-to-hong-kong.jpg
 
 Moved to Hong Kong on 7 January 2026 to focus on recovering from TSW. Regular doctor visits. It became a slow, precious few months - long days with Florence and her two cats, Kiki and Jiji, catch-ups with my childhood best friend Cinzia, and time with my parents. I helped Florence with her relocation to Taipei. I travelled between Hong Kong, Zhongshan, and Taipei.
 ***
 - date: 2026-04-08
 - icon: 🏝️
-- title: Moved to Mui Wo
+- title: I move to Mui Wo
 - location: Hong Kong - Mui Wo
 
 After a huge fight with Mom. A month of solitude on a remote island in Hong Kong. Cows wandering past while I cycled around. Ferry rides to get anywhere became the norm.
 ***
 - date: 2026-05-27
 - icon: 🏖️
-- title: First trip with childhood best friends
+- title: I travel with my childhood best friends in the UK
 - location: Cornwall, England
 - image: images/cornwall.jpg
 
@@ -390,24 +390,24 @@ After Charmaine's wedding, the three of us travelled around Cornwall. Their part
 ***
 - date: 2026-07-01
 - icon: ✈️
-- title: Moved to Tokyo
+- title: I move to Tokyo
 - image: images/moved-to-tokyo.jpg
 
 Moved for a job, referred by my ex-colleague Josh. Three months of being constantly confused - the language barrier, getting lost in Shinjuku station. Countless nights in jazz bars, trains to explore different cities, dipping myself in onsens, rushing to Japanese night classes after work. And I met some really good friends, Makie and Tahlia.
 ***
 - date: 2026-07-08
 - icon: 💼
-- title: Started at MemoryLab
+- title: First day at MemoryLab
 - location: Japan
 ***
 - date: 2026-07-15
 - icon: 🇯🇵
-- title: Started learning Japanese
+- title: I start learning Japanese
 ***
 - date: 2026-09-23
 - icon: ✈️
-- title: Moved to Vancouver
+- title: I move back to Vancouver
 ***
 - date: 2026-10-28
 - icon: 🏃‍♀️
-- title: Began running
+- title: I start running 3+ km

@@ -43,13 +43,13 @@ Mom wrote about my birth in a letter to her nieces, my cousins in Vancouver.
 
 With Granddad and my elder sister Florence. 6 May 1994.
 ***
-- date: 1997-04-16
+- date: 1997-04-02
 - icon: 🤕
 - title: I broke my left arm
 - location: Hong Kong - Sai Wan
 - image: images/broken-arm.jpg
 
-Around my 3rd birthday. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was quite naughty. I kept slipping my arm out of the sling whenever no adults were looking.
+Two weeks before my 3rd birthday. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was quite naughty. I kept slipping my arm out of the sling whenever no adults were looking.
 ***
 - date: 1997-09-03
 - icon: 🎒
@@ -67,7 +67,7 @@ Mum had a backup plan. If my sister and I failed to find jobs when we grew up, w
 ***
 - date: 2000-08-30
 - icon: 🎒
-- title: Started primary school at SSGPS
+- title: Started primary school
 ***
 - date: 2000-09-27
 - icon: 🥁
@@ -79,6 +79,12 @@ Mum had a backup plan. If my sister and I failed to find jobs when we grew up, w
 - image: images/lily-puppy.jpg
 
 Brought Lily home. My shih tzu puppy. I grew up with her, and I love her.
+***
+- date: 2001-07-11
+- icon: 📺
+- title: Appeared on TV for a charity show
+
+I forgot everything except this: I held Eason Chan's hand while he sang his new hit song "Shall We Talk".
 ***
 - date: 2001-11-14
 - icon: 🎹
@@ -96,11 +102,18 @@ SARS broke out on 27 March 2003. No school till the end of summer. That means...
 ***
 - date: 2006-08-30
 - icon: 🎒
-- title: Started secondary school at SSGC
+- title: Started secondary school
 ***
 - date: 2006-09-13
 - icon: 🏐
 - title: Joined the school volleyball team
+***
+- date: 2008-12-10
+- icon: 🏆
+- title: Won a game development award
+- image: images/game-award.jpg
+
+Won an award with my teammate for a lantern-themed quiz game we made.
 ***
 - date: 2010-07-28
 - icon: ✈️
@@ -126,7 +139,7 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 ***
 - date: 2014-01-29
 - icon: 🥾
-- title: Became an avid hiker
+- title: Temporarily became an avid hiker
 - image: images/hiking.jpg
 
 Weekly hikes with the university society. Six to eight hours of intense walking in the Peak District. Halfway through every hike, I regretted joining. Too intense. Too exhausting.
@@ -245,7 +258,7 @@ Moved to Hong Kong on 7 January 2026 to focus on recovering from TSW. Regular do
 - title: Moved to Mui Wo
 - location: Hong Kong - Mui Wo
 
-A month of solitude on a remote island in Hong Kong. Cows wandering past while I cycled around. Ferry rides to get anywhere became the norm. Made a new neighbour friend, Larana.
+After a huge fight with Mom. A month of solitude on a remote island in Hong Kong. Cows wandering past while I cycled around. Ferry rides to get anywhere became the norm.
 ***
 - date: 2026-06-24
 - icon: 💔

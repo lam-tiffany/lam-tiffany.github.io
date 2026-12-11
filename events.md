@@ -49,7 +49,7 @@ With Granddad and my elder sister Florence. 6 May 1994.
 - location: Hong Kong - Sai Wan
 - image: images/broken-arm.jpg
 
-Two weeks before my 3rd birthday. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was quite naughty. I kept slipping my arm out of the sling whenever no adults were looking.
+Two weeks before my 3rd birthday. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was told I was quite cheeky. I kept slipping my arm out of the sling whenever no adults were looking.
 ***
 - date: 1997-09-03
 - icon: 🎒
@@ -141,7 +141,7 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - title: Temporarily became an avid hiker
 - image: images/hiking.jpg
 
-Weekly hikes with the university society. Six to eight hours of intense walking in the Peak District. Halfway through every hike, I regretted joining. Too intense. Too exhausting.
+Weekly hikes with the university society. Six to eight hours of intense walking in the Peak District. Halfway through every hike, I regretted joining. Too intense. Too exhausting. The white jacket person was me!
 ***
 - date: 2015-01-14
 - icon: 🏺
@@ -267,9 +267,13 @@ Moved to Hong Kong on 7 January 2026 to focus on recovering from TSW. Regular do
 
 After a huge fight with Mom. A month of solitude on a remote island in Hong Kong. Cows wandering past while I cycled around. Ferry rides to get anywhere became the norm.
 ***
-- date: 2026-06-24
-- icon: 💔
-- title: Lost SundayBrunch@Tiffany's
+- date: 2026-05-27
+- icon: 🏖️
+- title: First UK trip with childhood best friends
+- location: Cornwall, England
+- image: images/cornwall.jpg
+
+After Charmaine's wedding, the three of us travelled around Cornwall. Their partners Kish and Kive came along. So did Charmaine's puppy, Honey.
 ***
 - date: 2026-07-01
 - icon: ✈️

@@ -51,6 +51,11 @@ With Granddad and my elder sister Florence. 6 May 1994.
 
 Two weeks before my 3rd birthday. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was told I was quite cheeky. I kept slipping my arm out of the sling whenever no adults were looking.
 ***
+- date: 1997-06-11
+- icon: 🤸
+- title: Started gymnastics
+- image: images/gymnastics.jpg
+***
 - date: 1997-07-02
 - icon: 🏠
 - title: Moved to Pokfulam

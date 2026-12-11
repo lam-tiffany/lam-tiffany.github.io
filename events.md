@@ -145,6 +145,7 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - date: 2014-01-29
 - icon: 🥾
 - title: Temporarily became an avid hiker
+- location: Peak District, England
 - image: images/hiking.jpg
 
 Weekly hikes with the university society. Six to eight hours of intense walking in the Peak District. Halfway through every hike, I regretted joining. Too intense. Too exhausting. The white jacket person was me!
@@ -156,6 +157,12 @@ Weekly hikes with the university society. Six to eight hours of intense walking 
 - image: images/pottery.jpg
 
 Met Hugh, the owner, at the Durham Christmas market. After a few exchanges, he agreed to teach me. I made some bowls over the next few months. Then I left them all in England and gave them to friends. So I have nothing to show for it except this photo.
+***
+- date: 2015-06-10
+- icon: 🇨🇭
+- title: First trip with Leona
+- location: Zurich, Bern, Lucerne, Geneva
+- image: images/switzerland.jpg
 ***
 - date: 2015-08-12
 - icon: 🚲
@@ -191,6 +198,11 @@ The hobby lasted three months.
 - date: 2016-09-07
 - icon: 💼
 - title: Started at Henley & Partners
+***
+- date: 2017-08-16
+- icon: 🚗
+- title: Passed my driving test
+- location: Hong Kong
 ***
 - date: 2017-09-06
 - icon: 🏥
@@ -248,6 +260,23 @@ Photo taken weeks before she passed.
 - icon: 💼
 - title: Started at FutureFit AI
 ***
+- date: 2020-06-10
+- icon: 🏠
+- title: First home in Vancouver
+- location: Nelson Avenue, Burnaby
+***
+- date: 2021-06-09
+- icon: 🏄
+- title: First time paddleboarding
+- location: Vancouver
+***
+- date: 2021-11-24
+- icon: 🚗
+- title: Passed my driving test in Vancouver
+- location: Vancouver
+
+Second attempt!
+***
 - date: 2022-07-13
 - icon: 💛
 - title: Started volunteering @ Mount Pleasant
@@ -257,6 +286,8 @@ As a digital literacy trainer to Cantonese-speaking elderly people living in the
 - date: 2024-01-03
 - icon: 🏠
 - title: Moved into my new apartment
+- location: Boundary Road, Vancouver
+- image: images/apartment.jpg
 ***
 - date: 2024-01-10
 - icon: 🏂

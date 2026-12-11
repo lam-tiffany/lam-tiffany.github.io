@@ -348,6 +348,9 @@ After Charmaine's wedding, the three of us travelled around Cornwall. Their part
 - date: 2026-07-01
 - icon: ✈️
 - title: Moved to Tokyo
+- image: images/moved-to-tokyo.jpg
+
+Moved for a job, referred by my ex-colleague Josh. Three months of being constantly confused - the language barrier, getting lost in Shinjuku station. Countless nights in jazz bars, trains to explore different cities, dipping myself in onsens, rushing to Japanese night classes after work. And I met some really good friends, Makie and Tahlia.
 ***
 - date: 2026-07-08
 - icon: 💼

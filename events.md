@@ -111,7 +111,6 @@ SARS broke out on 27 March 2003. No school till the end of summer. That means...
 - date: 2008-12-10
 - icon: 🏆
 - title: Won a game development award
-- image: images/game-award.jpg
 
 Won an award with my teammate for a lantern-themed quiz game we made.
 ***

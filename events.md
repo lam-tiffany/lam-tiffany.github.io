@@ -257,6 +257,13 @@ Photo taken weeks before she passed.
 - icon: 💼
 - title: Started at Boxful
 ***
+- date: 2019-02-13
+- icon: ✍️
+- title: Learned Tibetan
+- image: images/tibetan.jpg
+
+Dreamt of moving to Tibet, but the dream didn't last too long.
+***
 - date: 2019-06-12
 - icon: 🛶
 - title: Earned my kayak 1, 2 and 3-star awards

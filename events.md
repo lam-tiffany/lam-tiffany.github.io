@@ -43,6 +43,14 @@ Mom wrote about my birth in a letter to her nieces, my cousins in Vancouver.
 
 With Granddad and my elder sister Florence. 6 May 1994.
 ***
+- date: 1996-10-16
+- icon: 🩰
+- title: Learned ballet
+- location: Hong Kong
+- image: images/ballet.jpg
+
+With my sister. I was third from the left, and my sister was fourth. We said we were going to become ballet teachers together when we grew up (it didn't happen).
+***
 - date: 1997-04-02
 - icon: 🤕
 - title: I broke my left arm
@@ -108,6 +116,10 @@ Sometime when I was 7. I played a solo piece. I don't remember which one. I play
 - title: SARS outbreak
 
 SARS broke out on 27 March 2003. No school till the end of summer. That means... Yay!
+***
+- date: 2004-07-14
+- icon: 🎭
+- title: Played in a musical
 ***
 - date: 2006-08-30
 - icon: 🎒

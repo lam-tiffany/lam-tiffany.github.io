@@ -43,6 +43,12 @@ Mom wrote about my birth in a letter to her nieces, my cousins in Vancouver.
 
 With Granddad and my elder sister Florence. 6 May 1994.
 ***
+- date: 1997-09-03
+- icon: 🎒
+- title: Started kindergarten
+- location: Hong Kong - Sacred Heart Canossian Kindergarten
+- image: images/kindergarten.jpg
+***
 - date: 1997-10-15
 - icon: 🤕
 - title: I broke my left arm
@@ -108,6 +114,20 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - icon: 🎓
 - title: Started my degree at Durham
 - location: Durham, England
+- image: images/durham-card.jpg
+***
+- date: 2014-01-29
+- icon: 🥾
+- title: Began hiking with the university society
+- image: images/hiking.jpg
+***
+- date: 2016-06-01
+- icon: ✈️
+- title: Visited Florence in Iceland
+- location: Iceland - Reykjavik
+- image: images/iceland.jpg
+
+Florence was studying for her Masters in Reykjavik at the time.
 ***
 - date: 2016-06-22
 - icon: 🎓
@@ -122,6 +142,10 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - icon: 💼
 - title: Started at Henley & Partners
 ***
+- date: 2017-10-18
+- icon: 🍳
+- title: Started SundayBrunch@Tiffany's
+***
 - date: 2017-12-20
 - icon: 💼
 - title: Quit Henley & Partners
@@ -133,14 +157,13 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - date: 2018-01-10
 - icon: 💔
 - title: Lily passed away
+- image: images/lily.jpg
+
+Photo taken weeks before she passed.
 ***
 - date: 2018-01-17
 - icon: 📚
 - title: Started part-time tutoring
-***
-- date: 2018-02-07
-- icon: 🍳
-- title: Started SundayBrunch@Tiffany's
 ***
 - date: 2018-08-15
 - icon: 💼
@@ -149,6 +172,7 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - date: 2019-06-12
 - icon: 🛶
 - title: Kayak 1, 2 and 3-star awards
+- image: images/kayak.jpg
 ***
 - date: 2019-09-04
 - icon: 💼
@@ -170,9 +194,21 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - icon: 💼
 - title: Started at FutureFit AI
 ***
+- date: 2022-07-13
+- icon: 💛
+- title: Started volunteering @ Mount Pleasant
+
+As a digital literacy trainer to Cantonese-speaking elderly people living in the neighbourhood. Made a new friend, who was the program coordinator at the time, Lemuel.
+***
 - date: 2024-01-03
 - icon: 🏠
 - title: New apartment
+***
+- date: 2024-01-10
+- icon: 🏂
+- title: First time snowboarding
+- location: Vancouver - Grouse Mountain
+- image: images/snowboarding.jpg
 ***
 - date: 2025-07-16
 - icon: 👋

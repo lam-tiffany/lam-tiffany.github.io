@@ -325,7 +325,7 @@ As a digital literacy trainer to Cantonese-speaking elderly people living in the
 - icon: 🤕
 - title: TSW outbreak
 
-Topical steroid withdrawal broke out on 25 July 2025.
+Most challenging time in my life. One month bedridden, three months homebound. Physically intense and mentally soul-crushing. I learned so much about nutrition and holistic wellness during this period, and felt how supportive my friends and family are. During my homebound days, I promised myself when I get better, I would live my life to the fullest and always put health first.
 ***
 - date: 2025-08-13
 - icon: 🥁

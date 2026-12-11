@@ -149,6 +149,13 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 - icon: 📱
 - title: My first smartphone
 ***
+- date: 2012-06-13
+- icon: 🍔
+- title: First summer job
+- location: Stanley, Hong Kong
+
+Worked the whole summer as a promoter and waitress at a hamburger joint. Learned a lot of beer names. Had my first ever beer.
+***
 - date: 2012-09-12
 - icon: 🎓
 - title: Started my degree at Durham

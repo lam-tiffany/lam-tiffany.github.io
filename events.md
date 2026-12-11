@@ -143,6 +143,14 @@ First time away from my family. I was super excited. A one-month homestay in Mun
 
 Weekly hikes with the university society. Six to eight hours of intense walking in the Peak District. Halfway through every hike, I regretted joining. Too intense. Too exhausting.
 ***
+- date: 2015-01-14
+- icon: 🏺
+- title: Learned pottery throwing
+- location: Handknitted Pottery Studio, Esh Winning, County Durham
+- image: images/pottery.jpg
+
+Met Hugh, the owner, at the Durham Christmas market. After a few exchanges, he agreed to teach me. I made some bowls over the next few months. Then I left them all in England and gave them to friends. So I have nothing to show for it except this photo.
+***
 - date: 2016-06-01
 - icon: 🇮🇸
 - title: Visited Florence in Iceland

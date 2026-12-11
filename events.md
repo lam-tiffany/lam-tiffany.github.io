@@ -73,10 +73,8 @@ Mum had a backup plan. If my sister and I failed to find jobs when we grew up, w
 - date: 2000-08-30
 - icon: 🎒
 - title: Started primary school
-***
-- date: 2000-09-27
-- icon: 🥁
-- title: Started learning percussion
+
+School made everyone pick a musical instrument. I picked percussion, somehow. We performed at a school for the deaf once. Not sure what that was about. Mom found it hilarious. They couldn't hear us, so we couldn't be booed.
 ***
 - date: 2000-12-20
 - icon: 🐶
@@ -108,10 +106,8 @@ SARS broke out on 27 March 2003. No school till the end of summer. That means...
 - date: 2006-08-30
 - icon: 🎒
 - title: Started secondary school
-***
-- date: 2006-09-13
-- icon: 🏐
-- title: Joined the school volleyball team
+
+Joined the school volleyball team.
 ***
 - date: 2008-12-10
 - icon: 🏆

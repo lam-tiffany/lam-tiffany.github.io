@@ -51,6 +51,11 @@ With Granddad and my elder sister Florence. 6 May 1994.
 
 Two weeks before my 3rd birthday. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was told I was quite cheeky. I kept slipping my arm out of the sling whenever no adults were looking.
 ***
+- date: 1997-07-02
+- icon: 🏠
+- title: Moved to Pokfulam
+- location: Pokfulam, Hong Kong
+***
 - date: 1997-09-03
 - icon: 🎒
 - title: Started kindergarten
@@ -114,6 +119,11 @@ SARS broke out on 27 March 2003. No school till the end of summer. That means...
 
 Won an award with my teammate for a lantern-themed quiz game we made.
 ***
+- date: 2010-06-23
+- icon: 🏠
+- title: Moved to South Bay
+- location: South Bay, Hong Kong
+***
 - date: 2010-07-28
 - icon: ✈️
 - title: First time away from family
@@ -151,6 +161,12 @@ Weekly hikes with the university society. Six to eight hours of intense walking 
 
 Met Hugh, the owner, at the Durham Christmas market. After a few exchanges, he agreed to teach me. I made some bowls over the next few months. Then I left them all in England and gave them to friends. So I have nothing to show for it except this photo.
 ***
+- date: 2015-08-12
+- icon: 🚲
+- title: Finally learned to balance on a bike
+
+Then revenge biking. Two to three hours, almost daily, all summer.
+***
 - date: 2016-06-01
 - icon: 🇮🇸
 - title: Visited Florence in Iceland
@@ -163,10 +179,18 @@ Florence was studying for her Masters in Reykjavik at the time. I joined her at 
 - icon: 🎓
 - title: Graduated from Durham
 - location: Durham, England
+- image: images/graduation.jpg
 ***
 - date: 2016-06-29
 - icon: ✈️
 - title: Moved back to Hong Kong
+***
+- date: 2016-07-13
+- icon: 🌸
+- title: Learned ikebana
+- image: images/ikebana.jpg
+
+The hobby lasted three months.
 ***
 - date: 2016-09-07
 - icon: 💼

@@ -8,7 +8,7 @@
 <style>
   *{box-sizing:border-box}
   html,body{overflow-x:hidden;max-width:100%}
-  body{margin:0;background:#FFFEFA;color:#3B3B6B;font-family:"Space Mono",ui-monospace,monospace;min-height:100vh}
+  body{margin:0;background:#FFFEFA;color:#3B3B6B;font-family:"Space Mono",ui-monospace,monospace;min-height:100vh;-webkit-text-size-adjust:100%;text-size-adjust:100%}
   header{padding:28px 20px 0;max-width:1400px;margin:0 auto;width:100%}
   h1{font-family:"Permanent Marker",cursive;font-size:clamp(28px, 6.5vw, 72px);line-height:.9;margin:25px 0 0;color:#304D6D;font-weight:400;white-space:nowrap}
   .intro-wrap{margin:45px 0}
@@ -20,7 +20,7 @@
   .week{width:clamp(16px, 2.4vw, 26px);height:clamp(16px, 2.4vw, 26px);border-radius:7px;border:2px solid #AEA434;background:#fff;cursor:pointer;flex:0 0 auto}
   .week:hover{outline:3px solid #AEA434;outline-offset:1px}
   .week.current{background:#FFD93D;border-color:#E8A87C}
-  .birthday,.photo,.event{width:auto;height:auto;min-height:clamp(24px, 3vw, 28px);padding:3px 10px;font-size:clamp(11px, 1.6vw, 14px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
+  .birthday,.photo,.event{width:auto;height:auto;min-width:0;min-height:clamp(24px, 3vw, 28px);padding:3px 10px;font-size:clamp(11px, 1.6vw, 14px);font-weight:600;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;max-width:calc(100vw - 48px);overflow:hidden;text-overflow:ellipsis}
   #tip{position:fixed;z-index:10;display:none;background:#304D6D;color:#FFFFFF;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.6;max-width:360px;pointer-events:auto;box-shadow:0 8px 24px rgba(0,0,0,.25)}
   #tip a{color:#FFFFFF;text-decoration:underline;cursor:pointer}
   #tip b{font-size:15px}

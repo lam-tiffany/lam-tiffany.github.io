@@ -172,6 +172,10 @@ Florence was studying for her Masters in Reykjavik at the time. I joined her at 
 - icon: 💼
 - title: Started at Henley & Partners
 ***
+- date: 2017-09-06
+- icon: 🏥
+- title: Dad went to the emergency room
+***
 - date: 2017-10-18
 - icon: 🍳
 - title: Started SundayBrunch@Tiffany's

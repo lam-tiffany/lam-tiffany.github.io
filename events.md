@@ -174,8 +174,10 @@ Met Hugh, the owner, at the Durham Christmas market. After a few exchanges, he a
 - date: 2015-06-10
 - icon: 🇨🇭
 - title: First trip with Leona
-- location: Zurich, Bern, Lucerne, Geneva
+- location: Switzerland - Zurich, Bern, Lucerne, Geneva
 - image: images/switzerland.jpg
+
+I kept snapping pictures of her during our trip together. This is her in the streets of Geneva. She was pissed, actually, even though it wasn't so noticeable in the picture. The streets were dirty, and in her words, Genevians were quite rude.
 ***
 - date: 2015-08-12
 - icon: 🚲

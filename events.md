@@ -111,6 +111,14 @@ I forgot everything except this: I held Eason Chan's hand while he sang his new 
 
 Sometime when I was 7. I played a solo piece. I don't remember which one. I played a duet of "Can You Feel the Love Tonight" from The Lion King with my sister, at my piano teacher's recital. I loved the dress I wore that day. It had been passed down to me from an older family friend.
 ***
+- date: 2002-11-13
+- icon: 🎤
+- title: Won third place in solo verse speaking
+- location: Hong Kong
+- image: images/verse-speaking.jpg
+
+I recited "A Spike of Green" by Barbara Baker.
+***
 - date: 2003-03-26
 - icon: 😷
 - title: SARS outbreak

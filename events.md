@@ -115,6 +115,12 @@ Joined the school volleyball team.
 
 Won an award with my teammate for a lantern-themed quiz game we made.
 ***
+- date: 2009-11-11
+- icon: 🎧
+- title: Got my yellow iPod nano
+
+It had a built-in video camera. I listened to it everywhere, and vlogged with it almost everywhere I went!
+***
 - date: 2010-06-23
 - icon: 🏠
 - title: Moved to South Bay
@@ -264,6 +270,8 @@ Photo taken weeks before she passed.
 - icon: 🏠
 - title: First home in Vancouver
 - location: Nelson Avenue, Burnaby
+
+Rented, of course.
 ***
 - date: 2021-06-09
 - icon: 🏄
@@ -324,7 +332,7 @@ After a huge fight with Mom. A month of solitude on a remote island in Hong Kong
 ***
 - date: 2026-05-27
 - icon: 🏖️
-- title: First UK trip with childhood best friends
+- title: First trip with childhood best friends
 - location: Cornwall, England
 - image: images/cornwall.jpg
 

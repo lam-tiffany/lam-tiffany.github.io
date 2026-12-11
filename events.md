@@ -245,6 +245,7 @@ The hobby lasted three months.
 - date: 2017-10-18
 - icon: 🍳
 - title: Started SundayBrunch@Tiffany's
+- image: images/sunday-brunch.jpg
 ***
 - date: 2017-12-20
 - icon: 💼

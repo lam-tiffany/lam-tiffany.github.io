@@ -117,7 +117,7 @@ Sometime when I was 7. I played a solo piece. I don't remember which one. I play
 - location: Hong Kong
 - image: images/verse-speaking.jpg
 
-I recited "A Spike of Green" by Barbara Baker. Third place, but the credit goes to the adults. I just showed up and said the words, they did the other 50+ hours.
+I recited "A Spike of Green" by Barbara Baker. Third place, but the credit goes to the adults, obviously. I just showed up and said the words, they did the other 50+ hours.
 ***
 - date: 2003-03-26
 - icon: 😷

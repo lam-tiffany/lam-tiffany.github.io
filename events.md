@@ -43,25 +43,27 @@ Mom wrote about my birth in a letter to her nieces, my cousins in Vancouver.
 
 With Granddad and my elder sister Florence. 6 May 1994.
 ***
-- date: 1997-09-03
-- icon: 🎒
-- title: Started kindergarten
-- location: Hong Kong - Sacred Heart Canossian Kindergarten
-- image: images/kindergarten.jpg
-***
-- date: 1997-10-15
+- date: 1997-04-16
 - icon: 🤕
 - title: I broke my left arm
 - location: Hong Kong - Sai Wan
 - image: images/broken-arm.jpg
 
-Sometime when I was 3. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was quite naughty. I kept slipping my arm out of the sling whenever no adults were looking.
+Around my 3rd birthday. I jumped off a window ledge, pretending to be Superman landing on the ground. Broke my left arm. I was quite naughty. I kept slipping my arm out of the sling whenever no adults were looking.
+***
+- date: 1997-09-03
+- icon: 🎒
+- title: Started kindergarten
+- location: Hong Kong - Sacred Heart Canossian Kindergarten
+- image: images/kindergarten.jpg
+
+Started something dreadful that would last for two decades. I didn't know better at the time. Just look at that anticipating smile.
 ***
 - date: 1998-10-14
 - icon: 🎹
 - title: Started learning piano
 
-Started learning piano sometime when I was 4.
+Mum had a backup plan. If my sister and I failed to find jobs when we grew up, we could at least teach piano. So she started us young. I never got anywhere close to teaching piano.
 ***
 - date: 2000-08-30
 - icon: 🎒
